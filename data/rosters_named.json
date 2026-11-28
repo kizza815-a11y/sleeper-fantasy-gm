@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-11-27T20:40:00.081020+00:00",
+  "retrieved_at_utc": "2026-11-28T19:31:41.660268+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -407,7 +407,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12495",
@@ -568,7 +568,7 @@
           "name": "Isaiah Likely",
           "position": "TE",
           "team": "NYG",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8142",
@@ -626,14 +626,14 @@
           "name": "Isaiah Likely",
           "position": "TE",
           "team": "NYG",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
-          "injury_status": "Questionable"
+          "player_id": "11610",
+          "name": "Malik Washington",
+          "position": "WR",
+          "team": "MIA",
+          "injury_status": null
         },
         {
           "player_id": "13285",
@@ -1256,7 +1256,7 @@
           "name": "Keaton Mitchell",
           "position": "RB",
           "team": "LAC",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9758",
@@ -1488,7 +1488,7 @@
           "name": "Brenen Thompson",
           "position": "WR",
           "team": "LAC",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "13419",
@@ -1509,7 +1509,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "3163",
@@ -1523,7 +1523,7 @@
           "name": "Derrick Henry",
           "position": "RB",
           "team": "BAL",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4137",
@@ -1623,7 +1623,7 @@
           "name": "Derrick Henry",
           "position": "RB",
           "team": "BAL",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7594",
@@ -1672,7 +1672,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1804,7 +1804,7 @@
           "name": "Jordan Watkins",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12969",
@@ -1846,7 +1846,7 @@
           "name": "Justin Herbert",
           "position": "QB",
           "team": "LAC",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "6803",
@@ -1874,7 +1874,7 @@
           "name": "Brock Purdy",
           "position": "QB",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8210",
@@ -1923,7 +1923,7 @@
           "name": "Kayshon Boutte",
           "position": "WR",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9754",
@@ -1939,7 +1939,7 @@
           "name": "Brock Purdy",
           "position": "QB",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9224",
@@ -2084,7 +2084,7 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12482",
@@ -2098,7 +2098,7 @@
           "name": "Tez Johnson",
           "position": "WR",
           "team": "TB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12506",
@@ -2126,7 +2126,7 @@
           "name": "Tetairoa McMillan",
           "position": "WR",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13275",
@@ -2182,14 +2182,14 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5947",
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6826",
@@ -2289,7 +2289,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13346",
@@ -2317,7 +2317,7 @@
           "name": "Tetairoa McMillan",
           "position": "WR",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "10859",
@@ -2905,7 +2905,7 @@
           "name": "Treylon Burks",
           "position": "WR",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "starters": [
@@ -2970,7 +2970,7 @@
           "name": "Treylon Burks",
           "position": "WR",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -3164,7 +3164,7 @@
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
           "team": "SEA",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9500",
@@ -3229,7 +3229,7 @@
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
           "team": "SEA",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12519",
@@ -3445,7 +3445,7 @@
           "name": "Tommy Tremble",
           "position": "TE",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8110",
@@ -3768,7 +3768,7 @@
           "name": "Dalton Schultz",
           "position": "TE",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6783",
