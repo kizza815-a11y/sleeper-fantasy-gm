@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-04T20:17:20.557861+00:00",
+  "retrieved_at_utc": "2026-12-05T19:51:27.222221+00:00",
   "rostered_player_count": 369,
   "available_player_count": 2439,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -5020,7 +5020,7 @@
       "team": "HOU",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 454
     },
     {
@@ -5345,7 +5345,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 468
     },
     {
@@ -6181,19 +6181,6 @@
       "search_rank": 497
     },
     {
-      "player_id": "12510",
-      "name": "Jalen Milroe",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "SEA",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 497
-    },
-    {
       "player_id": "12511",
       "name": "Will Howard",
       "position": "QB",
@@ -6242,7 +6229,7 @@
       "team": "HOU",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 498
     },
     {
@@ -7919,7 +7906,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 550
     },
     {
@@ -9869,7 +9856,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 608
     },
     {
@@ -10246,7 +10233,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 615
     },
     {
@@ -13786,6 +13773,19 @@
       "search_rank": 679
     },
     {
+      "player_id": "13403",
+      "name": "Jam Miller",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "ATL",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 679
+    },
+    {
       "player_id": "14037",
       "name": "Rashad Rochelle",
       "position": "WR",
@@ -14367,7 +14367,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 689
     },
     {
