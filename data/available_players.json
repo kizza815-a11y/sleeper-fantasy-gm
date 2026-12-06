@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-05T19:51:27.222221+00:00",
+  "retrieved_at_utc": "2026-12-06T19:51:55.097246+00:00",
   "rostered_player_count": 369,
   "available_player_count": 2439,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -2966,7 +2966,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 371
     },
     {
@@ -4396,7 +4396,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 430
     },
     {
@@ -6424,7 +6424,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 503
     },
     {
@@ -7130,19 +7130,6 @@
       "search_rank": 528
     },
     {
-      "player_id": "6918",
-      "name": "Salvon Ahmed",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "CHI",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 528
-    },
-    {
       "player_id": "4125",
       "name": "Taywan Taylor",
       "position": "WR",
@@ -7308,7 +7295,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 534
     },
     {
@@ -8101,7 +8088,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 555
     },
     {
@@ -8907,7 +8894,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 577
     },
     {
@@ -9661,7 +9648,7 @@
       "team": "TB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 602
     },
     {
@@ -9856,7 +9843,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 608
     },
     {
@@ -10831,7 +10818,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 629
     },
     {
@@ -10870,7 +10857,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 630
     },
     {
@@ -11234,7 +11221,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 637
     },
     {
@@ -11390,7 +11377,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 640
     },
     {
@@ -11624,7 +11611,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 644
     },
     {
@@ -11819,7 +11806,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 647
     },
     {
@@ -12573,7 +12560,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 663
     },
     {
@@ -13149,6 +13136,19 @@
       "search_rank": 670
     },
     {
+      "player_id": "13333",
+      "name": "Deion Burks",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "IND",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 670
+    },
+    {
       "player_id": "2382",
       "name": "Duke Johnson",
       "position": "RB",
@@ -13327,7 +13327,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 673
     },
     {
@@ -14276,7 +14276,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 688
     },
     {
@@ -14731,7 +14731,7 @@
       "team": "GB",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 695
     },
     {
@@ -14926,7 +14926,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 698
     },
     {
