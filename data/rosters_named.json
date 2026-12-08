@@ -1,12 +1,12 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-08T01:55:50.196363+00:00",
+  "retrieved_at_utc": "2026-12-08T23:04:44.655328+00:00",
   "rosters": [
     {
       "roster_id": 1,
       "owner": "MickeyMouseOps1",
       "team_name": "The Rondo Rules 2.0",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "players": [
         {
@@ -371,7 +371,7 @@
       "roster_id": 2,
       "owner": "jarviswilliamsjr",
       "team_name": "Fuck Both Of U",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "players": [
         {
@@ -722,7 +722,7 @@
       "roster_id": 3,
       "owner": "CourtsideKyle",
       "team_name": "Vibes Only",
-      "wins": 12,
+      "wins": 13,
       "losses": 0,
       "players": [
         {
@@ -1008,10 +1008,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND",
           "injury_status": null
         }
       ],
@@ -1074,7 +1074,7 @@
       "owner": "philip1010",
       "team_name": "The Adams family ",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "players": [
         {
           "player_id": "10218",
@@ -1397,7 +1397,7 @@
       "owner": "RAYAR",
       "team_name": "IR ALL Pro",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "players": [
         {
           "player_id": "11566",
@@ -1668,17 +1668,17 @@
           "injury_status": null
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "ARI",
+          "team": "CAR",
           "injury_status": null
         },
         {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "MIN",
+          "team": "BAL",
           "injury_status": null
         },
         {
@@ -1689,10 +1689,10 @@
           "injury_status": null
         },
         {
-          "player_id": "10226",
-          "name": "Andrei Iosivas",
-          "position": "WR",
-          "team": "CIN",
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
           "injury_status": null
         }
       ],
@@ -1762,7 +1762,7 @@
       "owner": "WhiteVick",
       "team_name": "Brock's Purdy Balls",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "players": [
         {
           "player_id": "10229",
@@ -2070,7 +2070,7 @@
       "owner": "kizz815",
       "team_name": "Dr Doom ",
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "players": [
         {
           "player_id": "10859",
@@ -2420,7 +2420,7 @@
       "roster_id": 8,
       "owner": "CWilliStyle",
       "team_name": "RBU",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "players": [
         {
@@ -2771,7 +2771,7 @@
       "roster_id": 9,
       "owner": "daltonthomas",
       "team_name": "Poon Snatcher Down Under",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
       "players": [
         {
@@ -3023,7 +3023,7 @@
       "roster_id": 10,
       "owner": "KFresh55",
       "team_name": "\ud83d\udde3\ufe0fTook by a Crook!",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "players": [
         {
@@ -3239,45 +3239,17 @@
       ],
       "starters": [
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
           "position": "QB",
-          "team": "PHI",
+          "team": "KC",
           "injury_status": null
         },
         {
-          "player_id": "11586",
-          "name": "Blake Corum",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
           "position": "RB",
-          "team": "LAR",
-          "injury_status": null
-        },
-        {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB",
-          "injury_status": null
-        },
-        {
-          "player_id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "position": "WR",
-          "team": "SEA",
-          "injury_status": null
-        },
-        {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "team": "DAL",
-          "injury_status": null
-        },
-        {
-          "player_id": "9479",
-          "name": "Darnell Washington",
-          "position": "TE",
-          "team": "PIT",
+          "team": "CHI",
           "injury_status": null
         },
         {
@@ -3288,17 +3260,45 @@
           "injury_status": null
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL",
-          "injury_status": null
-        },
-        {
           "player_id": "6794",
           "name": "Justin Jefferson",
           "position": "WR",
           "team": "MIN",
+          "injury_status": null
+        },
+        {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "injury_status": null
+        },
+        {
+          "player_id": "9479",
+          "name": "Darnell Washington",
+          "position": "TE",
+          "team": "PIT",
+          "injury_status": null
+        },
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "injury_status": null
+        },
+        {
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF",
+          "injury_status": null
+        },
+        {
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
           "injury_status": null
         }
       ],
@@ -3347,7 +3347,7 @@
       "owner": "Bills24",
       "team_name": "Pats #12 Team",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "players": [
         {
           "player_id": "11292",
@@ -3698,7 +3698,7 @@
       "owner": "xPJ2x",
       "team_name": "Glass House",
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "players": [
         {
           "player_id": "10219",

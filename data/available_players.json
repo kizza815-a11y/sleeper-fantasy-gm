@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-08T01:55:50.204229+00:00",
+  "retrieved_at_utc": "2026-12-08T23:04:44.660293+00:00",
   "rostered_player_count": 369,
   "available_player_count": 2439,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -210,7 +210,7 @@
       "team": null,
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 164
     },
     {
@@ -272,7 +272,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -922,7 +922,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -1176,6 +1176,19 @@
       "search_rank": 284
     },
     {
+      "player_id": "13208",
+      "name": "Kyrese Rowan",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "NO",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 285
+    },
+    {
       "player_id": "8218",
       "name": "Max Borghi",
       "position": "RB",
@@ -1220,19 +1233,6 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 288
-    },
-    {
-      "player_id": "13208",
-      "name": "Kyrese Rowan",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
       ],
       "team": null,
       "status": "Active",
@@ -1980,6 +1980,19 @@
       "active": true,
       "injury_status": "Questionable",
       "search_rank": 330
+    },
+    {
+      "player_id": "3357",
+      "name": "Brandon Allen",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "NE",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 332
     },
     {
       "player_id": "1971",
@@ -6044,7 +6057,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": null,
+      "team": "NO",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -6194,19 +6207,6 @@
       "search_rank": 497
     },
     {
-      "player_id": "7559",
-      "name": "Ihmir Smith-Marsette",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 498
-    },
-    {
       "player_id": "12231",
       "name": "JJ Laap",
       "position": "WR",
@@ -6231,6 +6231,19 @@
       "active": true,
       "injury_status": "Out",
       "search_rank": 498
+    },
+    {
+      "player_id": "7559",
+      "name": "Ihmir Smith-Marsette",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "BAL",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 499
     },
     {
       "player_id": "12775",
@@ -6502,7 +6515,7 @@
       "team": null,
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 505
     },
     {
@@ -10406,6 +10419,19 @@
       "search_rank": 619
     },
     {
+      "player_id": "13879",
+      "name": "Jameson Geers",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 619
+    },
+    {
       "player_id": "13645",
       "name": "Michael Wortham",
       "position": "WR",
@@ -10841,10 +10867,10 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 630
     },
     {
@@ -11629,12 +11655,12 @@
     },
     {
       "player_id": "12826",
-      "name": "Ulysses Bentley",
+      "name": "Ulysses Bentley IV",
       "position": "RB",
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12141,7 +12167,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12510,19 +12536,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 662
-    },
-    {
-      "player_id": "3357",
-      "name": "Brandon Allen",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 663
     },
     {
       "player_id": "11748",
@@ -13081,19 +13094,6 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
-      "search_rank": 669
-    },
-    {
-      "player_id": "13429",
-      "name": "Seydou Traore",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "MIA",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
       "search_rank": 669
     },
     {
@@ -13886,7 +13886,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 681
     },
     {
@@ -31280,7 +31280,7 @@
       "team": null,
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 9999999
     },
     {
