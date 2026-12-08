@@ -1,11 +1,11 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-06T19:51:55.092295+00:00",
+  "retrieved_at_utc": "2026-12-08T01:55:50.196363+00:00",
   "rosters": [
     {
       "roster_id": 1,
       "owner": "MickeyMouseOps1",
-      "team_name": "1-2-3 Packers !",
+      "team_name": "The Rondo Rules 2.0",
       "wins": 7,
       "losses": 5,
       "players": [
@@ -14,7 +14,7 @@
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6865",
@@ -105,7 +105,7 @@
           "name": "Marvin Harrison Jr.",
           "position": "WR",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12530",
@@ -268,7 +268,7 @@
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11620",
@@ -289,7 +289,7 @@
           "name": "Marvin Harrison Jr.",
           "position": "WR",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7526",
@@ -428,7 +428,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12499",
@@ -533,7 +533,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "3294",
@@ -612,7 +612,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12489",
@@ -714,7 +714,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         }
       ]
     },
@@ -947,7 +947,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "starters": [
@@ -963,7 +963,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4034",
@@ -2147,7 +2147,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12521",
@@ -2245,7 +2245,7 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8129",
@@ -2317,7 +2317,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5947",
@@ -2428,7 +2428,7 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11597",
@@ -2575,7 +2575,7 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "7525",
@@ -2638,7 +2638,7 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9509",
@@ -3192,7 +3192,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9229",
@@ -3389,7 +3389,7 @@
           "name": "Keon Coleman",
           "position": "WR",
           "team": "BUF",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "11762",
@@ -3494,7 +3494,7 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7083",
@@ -3604,10 +3604,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11637",
-          "name": "Keon Coleman",
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
           "position": "WR",
-          "team": "BUF",
+          "team": "PIT",
           "injury_status": null
         },
         {
@@ -3632,11 +3632,11 @@
           "injury_status": null
         },
         {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT",
-          "injury_status": "Questionable"
+          "player_id": "1339",
+          "name": "Zach Ertz",
+          "position": "TE",
+          "team": "PHI",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -3858,7 +3858,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": null,
+          "team": "JAX",
           "injury_status": null
         },
         {
@@ -3894,7 +3894,7 @@
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7812",
