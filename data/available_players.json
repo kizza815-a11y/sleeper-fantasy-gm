@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-08T23:04:44.660293+00:00",
-  "rostered_player_count": 369,
-  "available_player_count": 2439,
+  "retrieved_at_utc": "2026-12-10T02:22:38.981810+00:00",
+  "rostered_player_count": 366,
+  "available_player_count": 2442,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -175,6 +175,19 @@
       "search_rank": 131
     },
     {
+      "player_id": "6865",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "LAR",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 136
+    },
+    {
       "player_id": "1149",
       "name": "Alshon Jeffery",
       "position": "WR",
@@ -199,19 +212,6 @@
       "active": true,
       "injury_status": "NA",
       "search_rank": 163
-    },
-    {
-      "player_id": "4018",
-      "name": "Joe Mixon",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 164
     },
     {
       "player_id": "138",
@@ -626,7 +626,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "search_rank": 242
     },
     {
@@ -639,7 +639,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 243
     },
     {
@@ -2693,7 +2693,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 362
     },
     {
@@ -2979,7 +2979,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 371
     },
     {
@@ -3356,7 +3356,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 387
     },
     {
@@ -4409,7 +4409,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 430
     },
     {
@@ -5670,7 +5670,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 482
     },
     {
@@ -6194,6 +6194,19 @@
       "search_rank": 497
     },
     {
+      "player_id": "12510",
+      "name": "Jalen Milroe",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "SEA",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 497
+    },
+    {
       "player_id": "12511",
       "name": "Will Howard",
       "position": "QB",
@@ -6229,7 +6242,7 @@
       "team": "HOU",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "search_rank": 498
     },
     {
@@ -6255,7 +6268,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 499
     },
     {
@@ -6723,7 +6736,7 @@
       "team": "KC",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 515
     },
     {
@@ -7143,6 +7156,19 @@
       "search_rank": 528
     },
     {
+      "player_id": "6918",
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "CHI",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 528
+    },
+    {
       "player_id": "4125",
       "name": "Taywan Taylor",
       "position": "WR",
@@ -7308,7 +7334,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 534
     },
     {
@@ -7832,6 +7858,19 @@
       "search_rank": 549
     },
     {
+      "player_id": "13270",
+      "name": "CJ Daniels",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "LAR",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 550
+    },
+    {
       "player_id": "2346",
       "name": "Devin Funchess",
       "position": "TE",
@@ -7867,7 +7906,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 550
     },
     {
@@ -8101,7 +8140,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 555
     },
     {
@@ -8348,7 +8387,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 563
     },
     {
@@ -8621,7 +8660,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 570
     },
     {
@@ -8868,7 +8907,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 576
     },
     {
@@ -9372,7 +9411,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "NO",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -9522,6 +9561,19 @@
       "search_rank": 598
     },
     {
+      "player_id": "13034",
+      "name": "Tyrone Broden",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "SEA",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 598
+    },
+    {
       "player_id": "13674",
       "name": "Chris Hilton",
       "position": "WR",
@@ -9661,7 +9713,7 @@
       "team": "TB",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 602
     },
     {
@@ -9895,7 +9947,7 @@
       "team": "GB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 608
     },
     {
@@ -10220,20 +10272,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
-      "search_rank": 615
-    },
-    {
-      "player_id": "13670",
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "ARI",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 615
     },
     {
@@ -10480,7 +10519,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "search_rank": 620
     },
     {
@@ -10740,7 +10779,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 625
     },
     {
@@ -10844,7 +10883,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 629
     },
     {
@@ -10883,7 +10922,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 630
     },
     {
@@ -10965,6 +11004,19 @@
       "search_rank": 632
     },
     {
+      "player_id": "4663",
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "WAS",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 632
+    },
+    {
       "player_id": "6850",
       "name": "Harrison Bryant",
       "position": "TE",
@@ -11026,7 +11078,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 633
     },
     {
@@ -11156,7 +11208,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 634
     },
     {
@@ -11221,7 +11273,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 636
     },
     {
@@ -11247,7 +11299,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 637
     },
     {
@@ -11403,7 +11455,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 640
     },
     {
@@ -11524,19 +11576,6 @@
       "search_rank": 643
     },
     {
-      "player_id": "11588",
-      "name": "Jawhar Jordan",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "HOU",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 643
-    },
-    {
       "player_id": "7080",
       "name": "Omar Bayless",
       "position": "WR",
@@ -11637,7 +11676,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 644
     },
     {
@@ -11832,7 +11871,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 647
     },
     {
@@ -12142,19 +12181,6 @@
         "QB"
       ],
       "team": "NYG",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 655
-    },
-    {
-      "player_id": "12787",
-      "name": "Josh Williams",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "TB",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12573,7 +12599,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 663
     },
     {
@@ -12911,7 +12937,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 666
     },
     {
@@ -13266,6 +13292,19 @@
       "search_rank": 672
     },
     {
+      "player_id": "8194",
+      "name": "Jashaun Corbin",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "DAL",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 672
+    },
+    {
       "player_id": "13129",
       "name": "Jermaine Terry",
       "position": "TE",
@@ -13390,6 +13429,19 @@
         "TE"
       ],
       "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 674
+    },
+    {
+      "player_id": "13299",
+      "name": "Nate Boerkircher",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "JAX",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13899,7 +13951,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "search_rank": 681
     },
     {
@@ -13951,7 +14003,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "search_rank": 682
     },
     {
@@ -14150,6 +14202,19 @@
       "search_rank": 685
     },
     {
+      "player_id": "5848",
+      "name": "Marquise Brown",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 685
+    },
+    {
       "player_id": "9220",
       "name": "Evan Hull",
       "position": "RB",
@@ -14170,6 +14235,19 @@
         "WR"
       ],
       "team": "NYG",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 686
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "NO",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -14276,7 +14354,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 688
     },
     {
@@ -14462,19 +14540,6 @@
       "search_rank": 690
     },
     {
-      "player_id": "12472",
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "CLE",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 690
-    },
-    {
       "player_id": "9495",
       "name": "Rakim Jarrett",
       "position": "WR",
@@ -14562,7 +14627,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 692
     },
     {
@@ -14793,7 +14858,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -14865,19 +14930,6 @@
       "search_rank": 697
     },
     {
-      "player_id": "8147",
-      "name": "John Metchie III",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "CAR",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 697
-    },
-    {
       "player_id": "14064",
       "name": "Roydell Williams",
       "position": "RB",
@@ -14926,7 +14978,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": "Out",
+      "injury_status": null,
       "search_rank": 698
     },
     {
@@ -31263,19 +31315,6 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 9999999
-    },
-    {
-      "player_id": "13034",
-      "name": "Tyrone Broden",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
       ],
       "team": null,
       "status": "Active",
