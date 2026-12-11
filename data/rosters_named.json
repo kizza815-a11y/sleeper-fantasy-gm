@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-10T02:22:38.977331+00:00",
+  "retrieved_at_utc": "2026-12-11T05:15:41.632575+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -573,10 +573,10 @@
       ],
       "starters": [
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "DAL",
+          "team": "LV",
           "injury_status": null
         },
         {
@@ -615,10 +615,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13311",
-          "name": "Chris Bell",
-          "position": "WR",
-          "team": "MIA",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
           "injury_status": null
         },
         {
@@ -828,7 +828,7 @@
           "name": "Barion Brown",
           "position": "WR",
           "team": "NO",
-          "injury_status": "Doubtful"
+          "injury_status": "Out"
         },
         {
           "player_id": "1479",
@@ -863,7 +863,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6790",
@@ -928,7 +928,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9221",
@@ -1056,10 +1056,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11616",
-          "name": "Jacob Cowing",
-          "position": "WR",
-          "team": "SF",
+          "player_id": "11186",
+          "name": "Carlos Washington Jr.",
+          "position": "RB",
+          "team": "MIA",
           "injury_status": null
         },
         {
@@ -1102,13 +1102,20 @@
           "name": "Kyle Williams",
           "position": "WR",
           "team": "NE",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "12863",
           "name": "Andrew Armstrong",
           "position": "WR",
           "team": "KC",
+          "injury_status": null
+        },
+        {
+          "player_id": "13270",
+          "name": "CJ Daniels",
+          "position": "WR",
+          "team": "LAR",
           "injury_status": null
         },
         {
@@ -1383,7 +1390,7 @@
           "name": "Jayden Daniels",
           "position": "QB",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9753",
@@ -1647,11 +1654,11 @@
           "injury_status": null
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "11603",
+          "name": "AJ Barner",
           "position": "TE",
-          "team": "CAR",
-          "injury_status": "Questionable"
+          "team": "SEA",
+          "injury_status": null
         },
         {
           "player_id": "3198",
@@ -1668,10 +1675,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
-          "position": "TE",
-          "team": "SEA",
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ",
           "injury_status": null
         }
       ],
@@ -2203,7 +2210,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6826",
@@ -2303,7 +2310,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13346",
@@ -2540,7 +2547,7 @@
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6904",
@@ -2912,7 +2919,7 @@
           "name": "Tutu Atwell",
           "position": "WR",
           "team": "LAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8135",
@@ -3083,13 +3090,6 @@
           "injury_status": null
         },
         {
-          "player_id": "13319",
-          "name": "Oscar Delp",
-          "position": "TE",
-          "team": "NO",
-          "injury_status": null
-        },
-        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -3129,6 +3129,13 @@
           "name": "Justin Jefferson",
           "position": "WR",
           "team": "MIN",
+          "injury_status": null
+        },
+        {
+          "player_id": "6865",
+          "name": "Colby Parkinson",
+          "position": "TE",
+          "team": "LAR",
           "injury_status": null
         },
         {
@@ -3178,14 +3185,14 @@
           "name": "Darnell Washington",
           "position": "TE",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9480",
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9488",
@@ -3250,7 +3257,7 @@
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11584",
@@ -3319,6 +3326,13 @@
           "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE",
+          "injury_status": null
+        },
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
           "injury_status": null
         },
         {
@@ -3427,6 +3441,13 @@
           "injury_status": null
         },
         {
+          "player_id": "4663",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS",
+          "injury_status": null
+        },
+        {
           "player_id": "4983",
           "name": "DJ Moore",
           "position": "WR",
@@ -3469,13 +3490,6 @@
           "injury_status": "IR"
         },
         {
-          "player_id": "7607",
-          "name": "Michael Carter",
-          "position": "RB",
-          "team": "TEN",
-          "injury_status": null
-        },
-        {
           "player_id": "7670",
           "name": "Joshua Palmer",
           "position": "WR",
@@ -3487,7 +3501,7 @@
           "name": "Tommy Tremble",
           "position": "TE",
           "team": "CAR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8110",
@@ -3530,13 +3544,6 @@
           "position": "RB",
           "team": "TEN",
           "injury_status": "IR"
-        },
-        {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "team": null,
-          "injury_status": null
         }
       ],
       "starters": [

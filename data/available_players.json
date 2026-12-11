@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-10T02:22:38.981810+00:00",
-  "rostered_player_count": 366,
-  "available_player_count": 2442,
+  "retrieved_at_utc": "2026-12-11T05:15:41.638497+00:00",
+  "rostered_player_count": 367,
+  "available_player_count": 2441,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -175,19 +175,6 @@
       "search_rank": 131
     },
     {
-      "player_id": "6865",
-      "name": "Colby Parkinson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "LAR",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 136
-    },
-    {
       "player_id": "1149",
       "name": "Alshon Jeffery",
       "position": "WR",
@@ -251,6 +238,19 @@
       "active": true,
       "injury_status": null,
       "search_rank": 183
+    },
+    {
+      "player_id": "96",
+      "name": "Aaron Rodgers",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 186
     },
     {
       "player_id": "232",
@@ -901,19 +901,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 268
-    },
-    {
-      "player_id": "11186",
-      "name": "Carlos Washington Jr.",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "MIA",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 270
     },
     {
       "player_id": "7599",
@@ -5050,6 +5037,19 @@
       "search_rank": 454
     },
     {
+      "player_id": "13319",
+      "name": "Oscar Delp",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "NO",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 454
+    },
+    {
       "player_id": "12412",
       "name": "Terrell Jennings",
       "position": "RB",
@@ -6268,7 +6268,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 499
     },
     {
@@ -7858,19 +7858,6 @@
       "search_rank": 549
     },
     {
-      "player_id": "13270",
-      "name": "CJ Daniels",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "LAR",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 550
-    },
-    {
       "player_id": "2346",
       "name": "Devin Funchess",
       "position": "TE",
@@ -7945,7 +7932,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 550
     },
     {
@@ -8387,7 +8374,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 563
     },
     {
@@ -10493,7 +10480,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 619
     },
     {
@@ -11004,19 +10991,6 @@
       "search_rank": 632
     },
     {
-      "player_id": "4663",
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "WAS",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 632
-    },
-    {
       "player_id": "6850",
       "name": "Harrison Bryant",
       "position": "TE",
@@ -11078,7 +11052,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 633
     },
     {
@@ -11819,7 +11793,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 646
     },
     {
@@ -12486,6 +12460,19 @@
       "search_rank": 660
     },
     {
+      "player_id": "7607",
+      "name": "Michael Carter",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "TEN",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 660
+    },
+    {
       "player_id": "8127",
       "name": "Charlie Kolar",
       "position": "TE",
@@ -12963,7 +12950,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 667
     },
     {
@@ -13743,7 +13730,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 678
     },
     {
@@ -14241,19 +14228,6 @@
       "search_rank": 686
     },
     {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "NO",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 686
-    },
-    {
       "player_id": "12832",
       "name": "Blayne Taylor",
       "position": "WR",
@@ -14729,6 +14703,19 @@
         "RB"
       ],
       "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 694
+    },
+    {
+      "player_id": "11616",
+      "name": "Jacob Cowing",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "SF",
       "status": "Active",
       "active": true,
       "injury_status": null,
