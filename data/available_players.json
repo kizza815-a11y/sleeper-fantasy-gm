@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-11T05:15:41.638497+00:00",
-  "rostered_player_count": 367,
-  "available_player_count": 2441,
+  "retrieved_at_utc": "2026-12-12T05:04:20.033815+00:00",
+  "rostered_player_count": 368,
+  "available_player_count": 2440,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -626,7 +626,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 242
     },
     {
@@ -5037,19 +5037,6 @@
       "search_rank": 454
     },
     {
-      "player_id": "13319",
-      "name": "Oscar Delp",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "NO",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 454
-    },
-    {
       "player_id": "12412",
       "name": "Terrell Jennings",
       "position": "RB",
@@ -6242,7 +6229,7 @@
       "team": "HOU",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 498
     },
     {
@@ -6450,7 +6437,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 503
     },
     {
@@ -6994,6 +6981,19 @@
         "WR"
       ],
       "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 523
+    },
+    {
+      "player_id": "13306",
+      "name": "Taylen Green",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "CLE",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -7893,7 +7893,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 550
     },
     {
@@ -9934,7 +9934,7 @@
       "team": "GB",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 608
     },
     {
@@ -10259,7 +10259,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 615
     },
     {
@@ -10506,7 +10506,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 620
     },
     {
@@ -10906,7 +10906,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "DEN",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12430,7 +12430,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 660
     },
     {
@@ -13143,19 +13143,6 @@
         "RB"
       ],
       "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 670
-    },
-    {
-      "player_id": "13333",
-      "name": "Deion Burks",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "IND",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13938,7 +13925,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 681
     },
     {
@@ -13990,7 +13977,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 682
     },
     {
