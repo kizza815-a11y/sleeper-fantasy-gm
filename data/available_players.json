@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-12T05:04:20.033815+00:00",
+  "retrieved_at_utc": "2026-12-13T03:55:12.695109+00:00",
   "rostered_player_count": 368,
-  "available_player_count": 2440,
+  "available_player_count": 2439,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -212,19 +212,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 176
-    },
-    {
-      "player_id": "9757",
-      "name": "Kendre Miller",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "DAL",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 180
     },
     {
       "player_id": "2309",
@@ -563,6 +550,19 @@
       "active": true,
       "injury_status": null,
       "search_rank": 236
+    },
+    {
+      "player_id": "6768",
+      "name": "Tua Tagovailoa",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 237
     },
     {
       "player_id": "11633",
@@ -1211,7 +1211,7 @@
       "team": "DET",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 287
     },
     {
@@ -2669,19 +2669,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 361
-    },
-    {
-      "player_id": "13289",
-      "name": "Drew Allar",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "PIT",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 362
     },
     {
       "player_id": "4985",
@@ -4316,6 +4303,19 @@
         "RB"
       ],
       "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 427
+    },
+    {
+      "player_id": "7812",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "ARI",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -7932,7 +7932,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 550
     },
     {
@@ -10480,7 +10480,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 619
     },
     {
@@ -10494,19 +10494,6 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
-      "search_rank": 620
-    },
-    {
-      "player_id": "11650",
-      "name": "Luke McCaffrey",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "WAS",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
       "search_rank": 620
     },
     {
@@ -10906,7 +10893,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "DEN",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11938,6 +11925,19 @@
       "active": true,
       "injury_status": null,
       "search_rank": 649
+    },
+    {
+      "player_id": "11608",
+      "name": "Isaiah Williams",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "NYJ",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 650
     },
     {
       "player_id": "12941",
@@ -13793,19 +13793,6 @@
         "RB"
       ],
       "team": "DAL",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 679
-    },
-    {
-      "player_id": "13403",
-      "name": "Jam Miller",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "ATL",
       "status": "Active",
       "active": true,
       "injury_status": null,
