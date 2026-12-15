@@ -1,12 +1,12 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-14T03:13:02.498569+00:00",
+  "retrieved_at_utc": "2026-12-15T09:27:30.221145+00:00",
   "rosters": [
     {
       "roster_id": 1,
       "owner": "MickeyMouseOps1",
       "team_name": "The Rondo Rules 2.0",
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "players": [
         {
@@ -371,7 +371,7 @@
       "roster_id": 2,
       "owner": "jarviswilliamsjr",
       "team_name": "Fuck Both Of U",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "players": [
         {
@@ -421,7 +421,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12495",
@@ -533,7 +533,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "3294",
@@ -568,7 +568,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6271",
@@ -714,7 +714,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         }
       ]
     },
@@ -723,7 +723,7 @@
       "owner": "CourtsideKyle",
       "team_name": "Vibes Only",
       "wins": 13,
-      "losses": 0,
+      "losses": 1,
       "players": [
         {
           "player_id": "10213",
@@ -1073,7 +1073,7 @@
       "roster_id": 4,
       "owner": "philip1010",
       "team_name": "The Adams family ",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "players": [
         {
@@ -1179,7 +1179,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "3155",
@@ -1356,7 +1356,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -1410,7 +1410,7 @@
       "roster_id": 5,
       "owner": "RAYAR",
       "team_name": "IR ALL Pro",
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "players": [
         {
@@ -1776,7 +1776,7 @@
       "owner": "WhiteVick",
       "team_name": "Brock's Purdy Balls",
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "players": [
         {
           "player_id": "10229",
@@ -1902,7 +1902,7 @@
           "name": "Mac Jones",
           "position": "QB",
           "team": "SF",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8126",
@@ -1944,7 +1944,7 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "9486",
@@ -2023,7 +2023,7 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11624",
@@ -2083,7 +2083,7 @@
       "roster_id": 7,
       "owner": "kizz815",
       "team_name": "Dr Doom ",
-      "wins": 2,
+      "wins": 3,
       "losses": 11,
       "players": [
         {
@@ -2217,7 +2217,7 @@
           "name": "David Njoku",
           "position": "TE",
           "team": "LAC",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4943",
@@ -2435,7 +2435,7 @@
       "owner": "CWilliStyle",
       "team_name": "RBU",
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "players": [
         {
           "player_id": "11560",
@@ -2575,7 +2575,7 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7525",
@@ -2758,7 +2758,7 @@
       "owner": "daltonthomas",
       "team_name": "Poon Snatcher Down Under",
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "players": [
         {
           "player_id": "10236",
@@ -2912,7 +2912,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7562",
@@ -2935,7 +2935,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6130",
@@ -3009,7 +3009,7 @@
       "roster_id": 10,
       "owner": "KFresh55",
       "team_name": "\ud83d\udde3\ufe0fTook by a Crook!",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "players": [
         {
@@ -3319,7 +3319,7 @@
       "owner": "Bills24",
       "team_name": "Pats #12 Team",
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "players": [
         {
           "player_id": "11292",
@@ -3670,14 +3670,14 @@
       "owner": "xPJ2x",
       "team_name": "Glass House",
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "players": [
         {
           "player_id": "10219",
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "11563",
@@ -3761,7 +3761,7 @@
           "name": "Drew Allar",
           "position": "QB",
           "team": "PIT",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13301",
@@ -3941,10 +3941,10 @@
           "injury_status": null
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
+          "player_id": "11630",
+          "name": "Roman Wilson",
+          "position": "WR",
+          "team": "PIT",
           "injury_status": null
         },
         {
@@ -3963,6 +3963,13 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "injury_status": "Out"
+        },
         {
           "player_id": "11589",
           "name": "Trey Benson",

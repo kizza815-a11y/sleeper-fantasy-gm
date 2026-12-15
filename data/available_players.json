@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-14T03:13:02.506312+00:00",
+  "retrieved_at_utc": "2026-12-15T09:27:30.225770+00:00",
   "rostered_player_count": 368,
   "available_player_count": 2438,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -1744,7 +1744,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 316
     },
     {
@@ -7819,6 +7819,19 @@
       "search_rank": 549
     },
     {
+      "player_id": "12851",
+      "name": "Rivaldo Fairweather",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "CHI",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 549
+    },
+    {
       "player_id": "6290",
       "name": "Scotty Miller",
       "position": "WR",
@@ -7917,19 +7930,6 @@
         "TE"
       ],
       "team": "JAX",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 550
-    },
-    {
-      "player_id": "12851",
-      "name": "Rivaldo Fairweather",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -8049,7 +8049,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "search_rank": 552
     },
     {
@@ -8605,7 +8605,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "LAC",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11234,7 +11234,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 636
     },
     {
@@ -14289,7 +14289,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 688
     },
     {
