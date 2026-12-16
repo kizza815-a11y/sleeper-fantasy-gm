@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-15T09:27:30.225770+00:00",
+  "retrieved_at_utc": "2026-12-16T05:33:27.084921+00:00",
   "rostered_player_count": 368,
-  "available_player_count": 2438,
+  "available_player_count": 2437,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -2040,7 +2040,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": null,
+      "team": "CAR",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -2092,7 +2092,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "LV",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -2461,6 +2461,19 @@
       "active": true,
       "injury_status": null,
       "search_rank": 352
+    },
+    {
+      "player_id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DET",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 353
     },
     {
       "player_id": "8632",
@@ -6239,7 +6252,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "BAL",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -8040,19 +8053,6 @@
       "search_rank": 552
     },
     {
-      "player_id": "6451",
-      "name": "Stephen Carlson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "CHI",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 552
-    },
-    {
       "player_id": "13042",
       "name": "Xavier Guillory",
       "position": "WR",
@@ -9574,19 +9574,6 @@
       "search_rank": 599
     },
     {
-      "player_id": "13110",
-      "name": "Zach Horton",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 599
-    },
-    {
       "player_id": "13580",
       "name": "Carsen Ryan",
       "position": "TE",
@@ -10805,7 +10792,7 @@
       "team": "BUF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 627
     },
     {
@@ -12131,7 +12118,7 @@
       "team": "LAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 655
     },
     {
@@ -12921,10 +12908,10 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 666
     },
     {
@@ -12938,19 +12925,6 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
-      "search_rank": 667
-    },
-    {
-      "player_id": "12700",
-      "name": "Gavin Bartholomew",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "MIN",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
       "search_rank": 667
     },
     {
@@ -13039,6 +13013,19 @@
         "RB"
       ],
       "team": null,
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 668
+    },
+    {
+      "player_id": "13110",
+      "name": "Zach Horton",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "LAR",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -14991,7 +14978,7 @@
       "team": null,
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 699
     },
     {
