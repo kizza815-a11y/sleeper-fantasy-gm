@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-16T20:45:53.152390+00:00",
+  "retrieved_at_utc": "2026-12-17T17:38:03.086669+00:00",
   "rostered_player_count": 372,
   "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -1198,7 +1198,7 @@
       "team": "DET",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 287
     },
     {
@@ -7230,7 +7230,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 531
     },
     {
@@ -9424,7 +9424,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "NE",
+      "team": "GB",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11728,7 +11728,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 646
     },
     {
@@ -13574,7 +13574,7 @@
       "team": null,
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 677
     },
     {
@@ -13626,7 +13626,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 678
     },
     {
