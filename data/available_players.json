@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-17T17:38:03.086669+00:00",
+  "retrieved_at_utc": "2026-12-18T17:22:05.886126+00:00",
   "rostered_player_count": 372,
   "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -1198,7 +1198,7 @@
       "team": "DET",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 287
     },
     {
@@ -7880,7 +7880,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 550
     },
     {
@@ -9102,7 +9102,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 587
     },
     {
@@ -9230,19 +9230,6 @@
         "QB"
       ],
       "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 591
-    },
-    {
-      "player_id": "11648",
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "ARI",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -10701,7 +10688,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 625
     },
     {
@@ -10753,7 +10740,7 @@
       "team": "BUF",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 627
     },
     {
@@ -10906,7 +10893,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "PIT",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11364,7 +11351,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 640
     },
     {
@@ -11585,7 +11572,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 644
     },
     {
@@ -13782,7 +13769,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 681
     },
     {
@@ -14592,6 +14579,19 @@
       "search_rank": 693
     },
     {
+      "player_id": "12496",
+      "name": "Tai Felton",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "MIN",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 693
+    },
+    {
       "player_id": "6234",
       "name": "Deonte Harty",
       "position": "WR",
@@ -14627,7 +14627,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 694
     },
     {
@@ -14858,7 +14858,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "LAC",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
