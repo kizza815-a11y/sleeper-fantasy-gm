@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-18T17:22:05.886126+00:00",
-  "rostered_player_count": 372,
-  "available_player_count": 2432,
+  "retrieved_at_utc": "2026-12-19T16:29:47.396886+00:00",
+  "rostered_player_count": 371,
+  "available_player_count": 2433,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -301,7 +301,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 194
     },
     {
@@ -6424,7 +6424,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 503
     },
     {
@@ -6697,7 +6697,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 514
     },
     {
@@ -7230,7 +7230,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 531
     },
     {
@@ -10090,7 +10090,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 612
     },
     {
@@ -11121,6 +11121,19 @@
       "search_rank": 634
     },
     {
+      "player_id": "6853",
+      "name": "Van Jefferson",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "WAS",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 634
+    },
+    {
       "player_id": "7521",
       "name": "Chris Blair",
       "position": "WR",
@@ -11715,7 +11728,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 646
     },
     {
@@ -13262,7 +13275,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 673
     },
     {
@@ -13613,7 +13626,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 678
     },
     {
@@ -13639,7 +13652,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 678
     },
     {
@@ -13769,7 +13782,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 681
     },
     {
@@ -13834,7 +13847,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 681
     },
     {
