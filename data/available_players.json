@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-19T16:29:47.396886+00:00",
+  "retrieved_at_utc": "2026-12-20T16:48:00.942588+00:00",
   "rostered_player_count": 371,
-  "available_player_count": 2433,
+  "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -1198,7 +1198,7 @@
       "team": "DET",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 287
     },
     {
@@ -6421,7 +6421,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "ATL",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -6996,7 +6996,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 523
     },
     {
@@ -7153,6 +7153,19 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
+      "search_rank": 528
+    },
+    {
+      "player_id": "6918",
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "CHI",
+      "status": "Active",
+      "active": true,
+      "injury_status": "Out",
       "search_rank": 528
     },
     {
@@ -8088,7 +8101,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 555
     },
     {
@@ -8595,7 +8608,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 570
     },
     {
@@ -9856,7 +9869,7 @@
       "team": "CIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 608
     },
     {
@@ -10688,7 +10701,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 625
     },
     {
@@ -10985,6 +10998,19 @@
         "WR"
       ],
       "team": "CLE",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 633
+    },
+    {
+      "player_id": "13712",
+      "name": "Hayden Large",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "CHI",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11550,19 +11576,6 @@
       "search_rank": 644
     },
     {
-      "player_id": "11237",
-      "name": "Jacob Saylors",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "DET",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 644
-    },
-    {
       "player_id": "5134",
       "name": "Keith Kirkwood",
       "position": "WR",
@@ -11780,7 +11793,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 647
     },
     {
@@ -13249,7 +13262,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 673
     },
     {
@@ -13643,19 +13656,6 @@
       "search_rank": 678
     },
     {
-      "player_id": "7531",
-      "name": "Feleipe Franks",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "CAR",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 678
-    },
-    {
       "player_id": "11651",
       "name": "Isaac Guerendo",
       "position": "RB",
@@ -13832,19 +13832,6 @@
         "TE"
       ],
       "team": "NE",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 681
-    },
-    {
-      "player_id": "10220",
-      "name": "Will Mallory",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "IND",
       "status": "Active",
       "active": true,
       "injury_status": "Out",
@@ -14871,7 +14858,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "LAC",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -14991,7 +14978,7 @@
       "team": "NO",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 700
     },
     {
