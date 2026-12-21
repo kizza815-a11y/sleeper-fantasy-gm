@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-20T16:48:00.942588+00:00",
+  "retrieved_at_utc": "2026-12-21T20:46:50.147929+00:00",
   "rostered_player_count": 371,
   "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -626,7 +626,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 243
     },
     {
@@ -2485,7 +2485,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 355
     },
     {
@@ -2940,7 +2940,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 371
     },
     {
@@ -4097,7 +4097,7 @@
       "team": "LAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 419
     },
     {
@@ -4695,7 +4695,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 442
     },
     {
@@ -4773,7 +4773,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 445
     },
     {
@@ -6151,7 +6151,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 496
     },
     {
@@ -6242,7 +6242,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 499
     },
     {
@@ -7334,7 +7334,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 534
     },
     {
@@ -8582,7 +8582,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 570
     },
     {
@@ -8712,7 +8712,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 573
     },
     {
@@ -8894,7 +8894,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 577
     },
     {
@@ -9427,7 +9427,7 @@
       "team": "GB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 596
     },
     {
@@ -9648,7 +9648,7 @@
       "team": "TB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 602
     },
     {
@@ -9843,7 +9843,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 608
     },
     {
@@ -9882,7 +9882,7 @@
       "team": "GB",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 608
     },
     {
@@ -10103,7 +10103,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 612
     },
     {
@@ -10805,7 +10805,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 629
     },
     {
@@ -10844,7 +10844,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 630
     },
     {
@@ -10901,7 +10901,7 @@
     },
     {
       "player_id": "8116",
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "position": "RB",
       "fantasy_positions": [
         "RB"
@@ -10987,7 +10987,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 633
     },
     {
@@ -11130,7 +11130,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 634
     },
     {
@@ -11208,7 +11208,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 636
     },
     {
@@ -11234,7 +11234,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 637
     },
     {
@@ -11868,7 +11868,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "BAL",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11988,7 +11988,7 @@
       "team": "TB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 652
     },
     {
@@ -13249,7 +13249,7 @@
       "team": "BAL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 672
     },
     {
@@ -14211,7 +14211,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 688
     },
     {
@@ -14224,7 +14224,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 688
     },
     {
@@ -14497,7 +14497,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 692
     },
     {
