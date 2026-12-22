@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-21T20:46:50.137358+00:00",
+  "retrieved_at_utc": "2026-12-22T18:44:18.751271+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -189,7 +189,7 @@
           "name": "Eli Stowers",
           "position": "TE",
           "team": "PHI",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11237",
@@ -891,7 +891,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6790",
@@ -956,7 +956,7 @@
           "name": "Joe Burrow",
           "position": "QB",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9221",
@@ -1081,7 +1081,7 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11186",
@@ -2308,7 +2308,7 @@
           "name": "Tank Dell",
           "position": "WR",
           "team": "HOU",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "starters": [
@@ -2638,7 +2638,7 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9509",
@@ -3281,38 +3281,38 @@
           "injury_status": null
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "position": "RB",
-          "team": "LAR",
-          "injury_status": null
-        },
-        {
-          "player_id": "12519",
-          "name": "Luther Burden III",
-          "position": "WR",
-          "team": "CHI",
-          "injury_status": null
-        },
-        {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF",
-          "injury_status": null
-        },
-        {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "position": "TE",
-          "team": "GB",
-          "injury_status": null
-        },
-        {
           "player_id": "13345",
           "name": "Jonah Coleman",
           "position": "RB",
           "team": "DEN",
+          "injury_status": null
+        },
+        {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "injury_status": null
+        },
+        {
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "injury_status": null
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "injury_status": null
+        },
+        {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
           "injury_status": null
         },
         {
@@ -3323,10 +3323,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9488",
-          "name": "Jaxon Smith-Njigba",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "SEA",
+          "team": "DAL",
           "injury_status": null
         }
       ],
@@ -3382,7 +3382,7 @@
           "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11562",
@@ -3908,7 +3908,7 @@
           "name": "Rashod Bateman",
           "position": "WR",
           "team": "BAL",
-          "injury_status": null
+          "injury_status": "NA"
         },
         {
           "player_id": "7588",

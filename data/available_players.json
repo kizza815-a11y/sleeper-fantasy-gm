@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-21T20:46:50.147929+00:00",
+  "retrieved_at_utc": "2026-12-22T18:44:18.759035+00:00",
   "rostered_player_count": 371,
   "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -3379,7 +3379,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "KC",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -6723,7 +6723,7 @@
       "team": "KC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 515
     },
     {
@@ -7461,7 +7461,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIN",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -8540,7 +8540,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "IND",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -10701,7 +10701,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 625
     },
     {
@@ -10777,6 +10777,19 @@
         "WR"
       ],
       "team": "PIT",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 629
+    },
+    {
+      "player_id": "13962",
+      "name": "Cameron Dorner",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "TEN",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11041,19 +11054,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 633
-    },
-    {
-      "player_id": "13962",
-      "name": "Cameron Dorner",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 634
     },
     {
       "player_id": "1329",
