@@ -1,11 +1,11 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-22T18:44:18.751271+00:00",
+  "retrieved_at_utc": "2026-12-23T18:39:03.230849+00:00",
   "rosters": [
     {
       "roster_id": 1,
       "owner": "MickeyMouseOps1",
-      "team_name": "The Rondo Rules 2.0",
+      "team_name": "The \ud83d\udc7b of Risky Business",
       "wins": 9,
       "losses": 5,
       "players": [
@@ -140,7 +140,7 @@
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13286",
@@ -175,7 +175,7 @@
           "name": "Tre' Harris",
           "position": "WR",
           "team": "LAC",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4892",
@@ -238,7 +238,7 @@
           "name": "Adam Randall",
           "position": "RB",
           "team": "BAL",
-          "injury_status": "Out"
+          "injury_status": null
         }
       ],
       "starters": [
@@ -312,7 +312,7 @@
           "name": "Tre' Harris",
           "position": "WR",
           "team": "LAC",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13286",
@@ -326,7 +326,7 @@
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "5859",
@@ -428,7 +428,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12499",
@@ -442,7 +442,7 @@
           "name": "Isaiah Bond",
           "position": "WR",
           "team": "CLE",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "12524",
@@ -533,7 +533,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "3294",
@@ -575,7 +575,7 @@
           "name": "Olamide Zaccheaus",
           "position": "WR",
           "team": "ATL",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "8131",
@@ -714,7 +714,7 @@
           "name": "Eli Heidenreich",
           "position": "RB",
           "team": "PIT",
-          "injury_status": "Out"
+          "injury_status": null
         }
       ]
     },
@@ -758,7 +758,7 @@
           "name": "Sione Vaki",
           "position": "RB",
           "team": "DET",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "12048",
@@ -779,7 +779,7 @@
           "name": "Jack Bech",
           "position": "WR",
           "team": "LV",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12487",
@@ -800,7 +800,7 @@
           "name": "Tyler Warren",
           "position": "TE",
           "team": "IND",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12520",
@@ -849,7 +849,7 @@
           "name": "Colbie Young",
           "position": "WR",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13533",
@@ -919,7 +919,7 @@
           "name": "Drake London",
           "position": "WR",
           "team": "ATL",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8161",
@@ -994,25 +994,25 @@
           "injury_status": null
         },
         {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
-          "team": "TEN",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
           "injury_status": null
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "10213",
+          "name": "Tre Tucker",
           "position": "WR",
-          "team": "ATL",
-          "injury_status": "Out"
+          "team": "LV",
+          "injury_status": null
         },
         {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
           "team": "IND",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1021,6 +1021,13 @@
           "name": "Michael Wilson",
           "position": "WR",
           "team": "ARI",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "12048",
+          "name": "George Holani",
+          "position": "RB",
+          "team": "SEA",
           "injury_status": "IR"
         },
         {
@@ -1036,13 +1043,6 @@
           "position": "WR",
           "team": "CAR",
           "injury_status": "IR"
-        },
-        {
-          "player_id": "8161",
-          "name": "Malik Willis",
-          "position": "QB",
-          "team": "MIA",
-          "injury_status": null
         },
         {
           "player_id": "8207",
@@ -1081,7 +1081,7 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11186",
@@ -1179,7 +1179,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "3155",
@@ -1200,7 +1200,7 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5045",
@@ -1356,7 +1356,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -1418,14 +1418,14 @@
           "name": "Jayden Daniels",
           "position": "QB",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12670",
@@ -1439,7 +1439,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13278",
@@ -1488,7 +1488,7 @@
           "name": "Aaron Jones Sr.",
           "position": "RB",
           "team": "MIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12502",
@@ -1523,14 +1523,14 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13420",
           "name": "Bryce Lance",
           "position": "WR",
           "team": "NO",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "3163",
@@ -1593,7 +1593,7 @@
           "name": "Christian Watson",
           "position": "WR",
           "team": "GB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4137",
@@ -1635,7 +1635,7 @@
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "421",
@@ -1647,18 +1647,18 @@
       ],
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "3163",
+          "name": "Jared Goff",
           "position": "QB",
-          "team": "CAR",
+          "team": "DET",
           "injury_status": null
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "SEA",
-          "injury_status": "Out"
+          "team": "BAL",
+          "injury_status": null
         },
         {
           "player_id": "7594",
@@ -1672,14 +1672,14 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8167",
           "name": "Christian Watson",
           "position": "WR",
           "team": "GB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8130",
@@ -1689,24 +1689,24 @@
           "injury_status": null
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "BAL",
+          "team": "SEA",
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "12502",
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN",
           "injury_status": null
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
           "position": "WR",
-          "team": "TB",
-          "injury_status": null
-        },
-        {
-          "player_id": "13276",
-          "name": "Omar Cooper Jr.",
-          "position": "WR",
-          "team": "NYJ",
+          "team": "ARI",
           "injury_status": null
         }
       ],
@@ -1811,7 +1811,7 @@
           "name": "Kimani Vidal",
           "position": "RB",
           "team": "LAC",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12507",
@@ -1853,7 +1853,7 @@
           "name": "Darius Cooper",
           "position": "WR",
           "team": "PHI",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13297",
@@ -1888,7 +1888,7 @@
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7049",
@@ -1965,7 +1965,7 @@
           "name": "Kayshon Boutte",
           "position": "WR",
           "team": "HOU",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "9754",
@@ -2046,7 +2046,7 @@
           "name": "Kimani Vidal",
           "position": "RB",
           "team": "LAC",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12529",
@@ -2161,7 +2161,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12521",
@@ -2182,7 +2182,7 @@
           "name": "Ty Simpson",
           "position": "QB",
           "team": "LAR",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13322",
@@ -2210,7 +2210,7 @@
           "name": "Josh Johnson",
           "position": "QB",
           "team": "ARI",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "4033",
@@ -2294,7 +2294,7 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8676",
@@ -2396,7 +2396,7 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12521",
@@ -2419,7 +2419,7 @@
           "name": "Ty Simpson",
           "position": "QB",
           "team": "LAR",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13322",
@@ -2505,7 +2505,7 @@
           "name": "Dont'e Thornton Jr.",
           "position": "WR",
           "team": "LV",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13320",
@@ -2533,7 +2533,7 @@
           "name": "Stefon Diggs",
           "position": "WR",
           "team": "WAS",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4037",
@@ -2582,7 +2582,7 @@
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7528",
@@ -2682,7 +2682,7 @@
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8111",
@@ -2710,7 +2710,7 @@
           "name": "Stefon Diggs",
           "position": "WR",
           "team": "WAS",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -2807,7 +2807,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13287",
@@ -2898,7 +2898,7 @@
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5870",
@@ -2926,7 +2926,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7562",
@@ -2956,7 +2956,7 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6130",
@@ -2977,7 +2977,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13294",
@@ -2991,7 +2991,7 @@
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "3634",
@@ -3059,14 +3059,14 @@
           "name": "Joe Milton",
           "position": "QB",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "11586",
@@ -3076,13 +3076,6 @@
           "injury_status": null
         },
         {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "team": "ARI",
-          "injury_status": "Out"
-        },
-        {
           "player_id": "12492",
           "name": "Pat Bryant",
           "position": "WR",
@@ -3090,11 +3083,18 @@
           "injury_status": null
         },
         {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "team": "PIT",
+          "injury_status": null
+        },
+        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
           "team": "CHI",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12519",
@@ -3332,18 +3332,25 @@
       ],
       "reserve": [
         {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
+          "injury_status": "Doubtful"
+        },
+        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
           "team": "CHI",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12545",
@@ -3410,7 +3417,7 @@
           "name": "MarShawn Lloyd",
           "position": "RB",
           "team": "GB",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "11629",
@@ -3480,7 +3487,7 @@
           "name": "Skyler Bell",
           "position": "WR",
           "team": "BUF",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "3214",
@@ -3564,7 +3571,7 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL",
-          "injury_status": "Out"
+          "injury_status": "IR"
         },
         {
           "player_id": "8188",
@@ -3632,10 +3639,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11762",
-          "name": "Anthony Gould",
+          "player_id": "4177",
+          "name": "Mack Hollins",
           "position": "WR",
-          "team": "IND",
+          "team": "NE",
           "injury_status": null
         },
         {
@@ -3646,10 +3653,10 @@
           "injury_status": null
         },
         {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
+          "player_id": "11762",
+          "name": "Anthony Gould",
           "position": "WR",
-          "team": "PIT",
+          "team": "IND",
           "injury_status": null
         },
         {
@@ -3717,7 +3724,7 @@
           "name": "Skyler Bell",
           "position": "WR",
           "team": "BUF",
-          "injury_status": "Out"
+          "injury_status": null
         }
       ]
     },
@@ -3796,7 +3803,7 @@
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12718",
@@ -3817,28 +3824,28 @@
           "name": "Drew Allar",
           "position": "QB",
           "team": "PIT",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
           "team": "WAS",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13307",
           "name": "Marlin Klein",
           "position": "TE",
           "team": "HOU",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13403",
           "name": "Jam Miller",
           "position": "RB",
           "team": "ATL",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "13405",
@@ -3866,7 +3873,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4881",
@@ -3955,6 +3962,13 @@
           "injury_status": null
         },
         {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "7543",
           "name": "Travis Etienne Jr.",
           "position": "RB",
@@ -3962,18 +3976,11 @@
           "injury_status": null
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "position": "WR",
           "team": "WAS",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC",
-          "injury_status": null
         },
         {
           "player_id": "8144",
@@ -3983,10 +3990,10 @@
           "injury_status": null
         },
         {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
+          "player_id": "5001",
+          "name": "Dalton Schultz",
           "position": "TE",
-          "team": "LAR",
+          "team": "HOU",
           "injury_status": null
         },
         {
@@ -4004,10 +4011,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
           "position": "WR",
-          "team": "LAR",
+          "team": "LAC",
           "injury_status": null
         }
       ],
@@ -4020,18 +4027,11 @@
           "injury_status": "IR"
         },
         {
-          "player_id": "13289",
-          "name": "Drew Allar",
-          "position": "QB",
-          "team": "PIT",
-          "injury_status": "Out"
-        },
-        {
           "player_id": "13403",
           "name": "Jam Miller",
           "position": "RB",
           "team": "ATL",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "4881",
@@ -4054,7 +4054,7 @@
           "name": "Marlin Klein",
           "position": "TE",
           "team": "HOU",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13405",
