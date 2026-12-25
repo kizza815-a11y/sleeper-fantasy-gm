@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-24T18:17:00.898734+00:00",
+  "retrieved_at_utc": "2026-12-25T18:18:38.226943+00:00",
   "rostered_player_count": 368,
   "available_player_count": 2434,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -7152,7 +7152,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 528
     },
     {
@@ -8088,7 +8088,7 @@
       "team": "CHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 555
     },
     {
@@ -10649,7 +10649,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 625
     },
     {
@@ -10740,7 +10740,7 @@
       "team": "BUF",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 627
     },
     {
@@ -11492,6 +11492,19 @@
         "WR"
       ],
       "team": "KC",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 643
+    },
+    {
+      "player_id": "11588",
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "HOU",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12950,7 +12963,7 @@
       "team": "PHI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 668
     },
     {
@@ -13897,19 +13910,6 @@
         "WR"
       ],
       "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 682
-    },
-    {
-      "player_id": "11570",
-      "name": "Rasheen Ali",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "BAL",
       "status": "Active",
       "active": true,
       "injury_status": null,
