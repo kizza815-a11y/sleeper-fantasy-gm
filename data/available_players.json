@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-25T18:18:38.226943+00:00",
-  "rostered_player_count": 368,
-  "available_player_count": 2434,
+  "retrieved_at_utc": "2026-12-26T17:17:48.010060+00:00",
+  "rostered_player_count": 370,
+  "available_player_count": 2432,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -613,7 +613,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 242
     },
     {
@@ -2953,7 +2953,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 371
     },
     {
@@ -4097,7 +4097,7 @@
       "team": "LAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 419
     },
     {
@@ -4695,7 +4695,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "search_rank": 442
     },
     {
@@ -7256,7 +7256,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 532
     },
     {
@@ -7880,7 +7880,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 550
     },
     {
@@ -8595,7 +8595,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 570
     },
     {
@@ -9245,7 +9245,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 591
     },
     {
@@ -9843,7 +9843,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 608
     },
     {
@@ -10688,7 +10688,7 @@
       "team": "NE",
       "status": "Active",
       "active": true,
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "search_rank": 625
     },
     {
@@ -10805,7 +10805,7 @@
       "team": "DEN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 629
     },
     {
@@ -12362,7 +12362,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "SEA",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12445,19 +12445,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 660
-    },
-    {
-      "player_id": "8127",
-      "name": "Charlie Kolar",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "LAC",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 661
     },
     {
       "player_id": "4718",
@@ -13123,19 +13110,6 @@
       "search_rank": 670
     },
     {
-      "player_id": "13333",
-      "name": "Deion Burks",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "IND",
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 670
-    },
-    {
       "player_id": "2382",
       "name": "Duke Johnson",
       "position": "RB",
@@ -13288,7 +13262,7 @@
       "team": "BAL",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 672
     },
     {
