@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-26T17:17:48.010060+00:00",
+  "retrieved_at_utc": "2026-12-27T17:46:34.545611+00:00",
   "rostered_player_count": 370,
-  "available_player_count": 2432,
+  "available_player_count": 2430,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -301,7 +301,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 194
     },
     {
@@ -626,7 +626,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 243
     },
     {
@@ -4383,7 +4383,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 430
     },
     {
@@ -6151,7 +6151,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 496
     },
     {
@@ -6229,7 +6229,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 499
     },
     {
@@ -6983,7 +6983,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 523
     },
     {
@@ -7321,7 +7321,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 534
     },
     {
@@ -8699,7 +8699,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 573
     },
     {
@@ -8881,7 +8881,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 577
     },
     {
@@ -9648,7 +9648,7 @@
       "team": "TB",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 602
     },
     {
@@ -9832,19 +9832,6 @@
       "active": true,
       "injury_status": null,
       "search_rank": 607
-    },
-    {
-      "player_id": "13726",
-      "name": "Camden Brown",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "DAL",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 608
     },
     {
       "player_id": "11607",
@@ -10649,7 +10636,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 625
     },
     {
@@ -10676,19 +10663,6 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
-      "search_rank": 625
-    },
-    {
-      "player_id": "7204",
-      "name": "Reggie Gilliam",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "NE",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
       "search_rank": 625
     },
     {
@@ -10987,7 +10961,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 633
     },
     {
@@ -11117,7 +11091,7 @@
       "team": "IND",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 634
     },
     {
@@ -11195,7 +11169,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 636
     },
     {
@@ -11221,7 +11195,7 @@
       "team": "WAS",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 637
     },
     {
@@ -11377,7 +11351,7 @@
       "team": "LAC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 640
     },
     {
@@ -12508,7 +12482,7 @@
       "team": "NYJ",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 662
     },
     {
@@ -13275,7 +13249,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 673
     },
     {
@@ -13860,7 +13834,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 682
     },
     {
@@ -14094,7 +14068,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 686
     },
     {
@@ -14211,7 +14185,7 @@
       "team": "ATL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 688
     },
     {
@@ -14484,7 +14458,7 @@
       "team": "CAR",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 692
     },
     {
@@ -14991,7 +14965,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 700
     },
     {
