@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-27T17:46:34.545611+00:00",
+  "retrieved_at_utc": "2026-12-28T21:57:42.357369+00:00",
   "rostered_player_count": 370,
   "available_player_count": 2430,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -3330,7 +3330,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 387
     },
     {
@@ -6710,7 +6710,7 @@
       "team": "KC",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 515
     },
     {
@@ -7456,12 +7456,12 @@
     },
     {
       "player_id": "13850",
-      "name": "Octavian Smith",
+      "name": "Octavian Smith Jr.",
       "position": "WR",
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11147,6 +11147,19 @@
       "search_rank": 635
     },
     {
+      "player_id": "7943",
+      "name": "Zach Davidson",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "BUF",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 635
+    },
+    {
       "player_id": "6847",
       "name": "Devin Duvernay",
       "position": "WR",
@@ -11585,7 +11598,7 @@
       "team": "SF",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 644
     },
     {
@@ -13015,7 +13028,7 @@
       "team": "DAL",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 669
     },
     {
@@ -13661,19 +13674,6 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ],
-      "team": null,
-      "status": "Active",
-      "active": true,
-      "injury_status": null,
-      "search_rank": 678
-    },
-    {
-      "player_id": "7943",
-      "name": "Zach Davidson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
       ],
       "team": null,
       "status": "Active",

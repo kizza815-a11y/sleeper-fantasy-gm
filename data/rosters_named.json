@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-27T17:46:34.539060+00:00",
+  "retrieved_at_utc": "2026-12-28T21:57:42.349887+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -140,7 +140,7 @@
           "name": "Travis Hunter",
           "position": "DB",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "5022",
@@ -349,7 +349,7 @@
           "name": "Travis Hunter",
           "position": "DB",
           "team": "JAX",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13329",
@@ -519,7 +519,7 @@
           "name": "Mike Washington Jr.",
           "position": "RB",
           "team": "LV",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13311",
@@ -650,11 +650,11 @@
           "injury_status": null
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
           "position": "WR",
-          "team": "SF",
-          "injury_status": "Out"
+          "team": "BAL",
+          "injury_status": null
         },
         {
           "player_id": "13285",
@@ -835,7 +835,7 @@
           "name": "Josh Cameron",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13414",
@@ -926,14 +926,14 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8207",
           "name": "Tyler Goodson",
           "position": "RB",
           "team": "DAL",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -1102,7 +1102,7 @@
           "name": "Brian Thomas Jr.",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12498",
@@ -1874,7 +1874,7 @@
           "name": "Geno Smith",
           "position": "QB",
           "team": "NYJ",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "6797",
@@ -1894,7 +1894,7 @@
           "player_id": "7049",
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null,
+          "team": "WAS",
           "injury_status": null
         },
         {
@@ -2189,7 +2189,7 @@
           "name": "Denzel Boston",
           "position": "WR",
           "team": "CLE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13413",
@@ -2498,7 +2498,7 @@
           "name": "Dont'e Thornton Jr.",
           "position": "WR",
           "team": "LV",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13320",
@@ -3164,7 +3164,7 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "team": "DAL",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6794",
@@ -3178,7 +3178,7 @@
           "name": "Colby Parkinson",
           "position": "TE",
           "team": "LAR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7567",
@@ -3320,7 +3320,7 @@
           "name": "CeeDee Lamb",
           "position": "WR",
           "team": "DAL",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -3922,7 +3922,7 @@
           "name": "Garrett Wilson",
           "position": "WR",
           "team": "NYJ",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8147",
@@ -3987,7 +3987,7 @@
           "name": "Garrett Wilson",
           "position": "WR",
           "team": "NYJ",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
