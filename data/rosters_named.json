@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-28T21:57:42.349887+00:00",
+  "retrieved_at_utc": "2026-12-29T19:36:38.985887+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -744,7 +744,7 @@
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11632",
@@ -926,7 +926,7 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8207",
@@ -947,7 +947,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "starters": [
@@ -963,7 +963,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4034",
@@ -1087,8 +1087,8 @@
           "player_id": "11186",
           "name": "Carlos Washington Jr.",
           "position": "RB",
-          "team": "MIA",
-          "injury_status": "Out"
+          "team": null,
+          "injury_status": null
         },
         {
           "player_id": "11625",
@@ -1523,7 +1523,7 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13420",
@@ -1614,7 +1614,7 @@
           "name": "Isaac TeSlaa",
           "position": "WR",
           "team": "DET",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13268",
@@ -1700,7 +1700,7 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13670",
@@ -1797,7 +1797,7 @@
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11627",
@@ -2030,7 +2030,7 @@
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9754",
@@ -2287,7 +2287,7 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8676",
@@ -3076,13 +3076,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12511",
-          "name": "Will Howard",
-          "position": "QB",
-          "team": "PIT",
-          "injury_status": null
-        },
-        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -3143,13 +3136,6 @@
           "name": "Zavion Thomas",
           "position": "WR",
           "team": "CHI",
-          "injury_status": null
-        },
-        {
-          "player_id": "13760",
-          "name": "Jaden Bradley",
-          "position": "WR",
-          "team": "WAS",
           "injury_status": null
         },
         {
@@ -3260,11 +3246,11 @@
       ],
       "starters": [
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
           "position": "QB",
-          "team": "IND",
-          "injury_status": "Questionable"
+          "team": "KC",
+          "injury_status": null
         },
         {
           "player_id": "11586",
@@ -3316,11 +3302,11 @@
           "injury_status": null
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
           "position": "WR",
-          "team": "DAL",
-          "injury_status": "Questionable"
+          "team": "BUF",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -3336,6 +3322,13 @@
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI",
           "injury_status": "Out"
         },
         {
@@ -3852,7 +3845,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4881",
@@ -3945,7 +3938,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7543",

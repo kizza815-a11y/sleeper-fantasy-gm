@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-28T21:57:42.357369+00:00",
-  "rostered_player_count": 370,
-  "available_player_count": 2430,
+  "retrieved_at_utc": "2026-12-29T19:36:38.992072+00:00",
+  "rostered_player_count": 368,
+  "available_player_count": 2431,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -3815,6 +3815,19 @@
       "search_rank": 408
     },
     {
+      "player_id": "13760",
+      "name": "Jaden Bradley",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "WAS",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 408
+    },
+    {
       "player_id": "8061",
       "name": "Jake Hausmann",
       "position": "TE",
@@ -5641,7 +5654,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "MIA",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -6175,6 +6188,19 @@
         "QB"
       ],
       "team": "SEA",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 497
+    },
+    {
+      "player_id": "12511",
+      "name": "Will Howard",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "PIT",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11689,7 +11715,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 645
     },
     {
@@ -13019,19 +13045,6 @@
       "search_rank": 669
     },
     {
-      "player_id": "10871",
-      "name": "Luke Schoonmaker",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "DAL",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Out",
-      "search_rank": 669
-    },
-    {
       "player_id": "10860",
       "name": "Malik Cunningham",
       "position": "WR",
@@ -13207,7 +13220,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "SEA",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
