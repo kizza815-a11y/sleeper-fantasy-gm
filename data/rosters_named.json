@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-30T23:27:40.178036+00:00",
+  "retrieved_at_utc": "2026-12-31T19:29:45.252843+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -278,10 +278,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
           "injury_status": null
         },
         {
@@ -1874,7 +1874,7 @@
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "7049",
@@ -2112,7 +2112,7 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12482",
@@ -2303,7 +2303,7 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12512",
@@ -2758,7 +2758,7 @@
           "name": "Emanuel Wilson",
           "position": "RB",
           "team": "SEA",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11574",
@@ -2919,7 +2919,7 @@
           "name": "Treylon Burks",
           "position": "WR",
           "team": "WAS",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8223",
@@ -2942,7 +2942,7 @@
           "name": "Emanuel Wilson",
           "position": "RB",
           "team": "SEA",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11579",
@@ -3948,10 +3948,10 @@
           "injury_status": null
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
           "position": "RB",
-          "team": "CIN",
+          "team": "WAS",
           "injury_status": null
         },
         {

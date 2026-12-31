@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-30T23:27:40.182792+00:00",
+  "retrieved_at_utc": "2026-12-31T19:29:45.260499+00:00",
   "rostered_player_count": 371,
   "available_player_count": 2427,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
@@ -301,7 +301,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 194
     },
     {
@@ -9827,7 +9827,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "CIN",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -10711,7 +10711,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "PIT",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11582,7 +11582,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "JAX",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12089,7 +12089,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "SEA",
+      "team": "PHI",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13168,7 +13168,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "SEA",
       "status": "Active",
       "active": true,
       "injury_status": null,
