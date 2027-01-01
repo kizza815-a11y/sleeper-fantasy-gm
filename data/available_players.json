@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2026-12-31T19:29:45.260499+00:00",
+  "retrieved_at_utc": "2027-01-01T19:25:45.327169+00:00",
   "rostered_player_count": 371,
-  "available_player_count": 2427,
+  "available_player_count": 2428,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -301,7 +301,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 194
     },
     {
@@ -4019,7 +4019,7 @@
       "team": "CLE",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 417
     },
     {
@@ -4695,7 +4695,7 @@
       "team": "MIA",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 442
     },
     {
@@ -6203,7 +6203,7 @@
       "team": "HOU",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 498
     },
     {
@@ -9827,7 +9827,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "CIN",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -10075,6 +10075,19 @@
         "QB"
       ],
       "team": "BUF",
+      "status": "Active",
+      "active": true,
+      "injury_status": null,
+      "search_rank": 613
+    },
+    {
+      "player_id": "13898",
+      "name": "Corey Rucker",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "PHI",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -10376,7 +10389,7 @@
       "team": "PIT",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 619
     },
     {
@@ -10688,7 +10701,7 @@
       "team": "BUF",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 627
     },
     {
@@ -10932,7 +10945,7 @@
       "fantasy_positions": [
         "QB"
       ],
-      "team": "MIN",
+      "team": null,
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -12024,7 +12037,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "DAL",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13314,7 +13327,7 @@
       "team": "JAX",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 674
     },
     {
@@ -13766,7 +13779,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": null,
+      "team": "DAL",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13938,7 +13951,7 @@
       "team": "BUF",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 684
     },
     {
