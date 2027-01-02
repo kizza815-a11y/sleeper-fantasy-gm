@@ -1,6 +1,6 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2027-01-01T19:25:45.320022+00:00",
+  "retrieved_at_utc": "2027-01-02T17:52:49.672531+00:00",
   "rosters": [
     {
       "roster_id": 1,
@@ -505,7 +505,7 @@
           "name": "Mike Washington Jr.",
           "position": "RB",
           "team": "LV",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13311",
@@ -554,7 +554,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "6271",
@@ -730,7 +730,7 @@
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG",
-          "injury_status": "Out"
+          "injury_status": "IR"
         },
         {
           "player_id": "11632",
@@ -842,7 +842,7 @@
           "name": "Barion Brown",
           "position": "WR",
           "team": "NO",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "1479",
@@ -863,7 +863,7 @@
           "name": "Christian McCaffrey",
           "position": "RB",
           "team": "SF",
-          "injury_status": "Doubtful"
+          "injury_status": "Out"
         },
         {
           "player_id": "4217",
@@ -919,7 +919,7 @@
           "name": "Tyler Goodson",
           "position": "RB",
           "team": "DAL",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -1116,7 +1116,7 @@
           "name": "Kyle Williams",
           "position": "WR",
           "team": "NE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12863",
@@ -1165,7 +1165,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "3155",
@@ -1342,7 +1342,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         }
       ],
       "reserve": [
@@ -1411,7 +1411,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12670",
@@ -1425,7 +1425,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13278",
@@ -1544,7 +1544,7 @@
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "10226",
@@ -1672,14 +1672,14 @@
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7547",
@@ -2266,7 +2266,7 @@
           "name": "Jalen Nailor",
           "position": "WR",
           "team": "LV",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8205",
@@ -2484,7 +2484,7 @@
           "name": "Dont'e Thornton Jr.",
           "position": "WR",
           "team": "LV",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13320",
@@ -2561,7 +2561,7 @@
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "7528",
@@ -2661,7 +2661,7 @@
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8111",
@@ -3164,7 +3164,7 @@
           "name": "Colby Parkinson",
           "position": "TE",
           "team": "LAR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6918",
@@ -3396,7 +3396,7 @@
           "name": "Will Shipley",
           "position": "RB",
           "team": "PHI",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11581",

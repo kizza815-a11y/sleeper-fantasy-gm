@@ -1,8 +1,8 @@
 {
   "league_id": "1312908933546934272",
-  "retrieved_at_utc": "2027-01-01T19:25:45.327169+00:00",
+  "retrieved_at_utc": "2027-01-02T17:52:49.678033+00:00",
   "rostered_player_count": 371,
-  "available_player_count": 2428,
+  "available_player_count": 2427,
   "note": "Unrostered in league; Sleeper waiver eligibility and claim timing may differ.",
   "players": [
     {
@@ -301,7 +301,7 @@
       "team": "NYG",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 194
     },
     {
@@ -3330,7 +3330,7 @@
       "team": "LV",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 387
     },
     {
@@ -6164,7 +6164,7 @@
       "team": "SEA",
       "status": "Active",
       "active": true,
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 497
     },
     {
@@ -6191,19 +6191,6 @@
       "status": "Active",
       "active": true,
       "injury_status": null,
-      "search_rank": 498
-    },
-    {
-      "player_id": "11320",
-      "name": "Nikko Remigio",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "HOU",
-      "status": "Active",
-      "active": true,
-      "injury_status": "Questionable",
       "search_rank": 498
     },
     {
@@ -9219,7 +9206,7 @@
       "team": "ARI",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 591
     },
     {
@@ -10945,7 +10932,7 @@
       "fantasy_positions": [
         "QB"
       ],
-      "team": null,
+      "team": "NYG",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -11595,7 +11582,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "KC",
       "status": "Active",
       "active": true,
       "injury_status": null,
@@ -13483,7 +13470,7 @@
       "team": "MIN",
       "status": "Active",
       "active": true,
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 677
     },
     {
